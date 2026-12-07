@@ -1262,8 +1262,8 @@ test_hash_first="$INTERN_TEMP_DIR/$TEST_NAME-$(basename $1).hash"
 test_hash_second="$INTERN_TEMP_DIR/$TEST_NAME-$(basename $2).hash"
 
 $MP4BOX -hash -std $1 > $test_hash_first 2> /dev/null
-$MP4BOX -hash -std $1 > $test_hash_second 2> /dev/null
-$DIFF $test_hash_first $test_hash_first > /dev/null
+$MP4BOX -hash -std $2 > $test_hash_second 2> /dev/null
+$DIFF $test_hash_first $test_hash_second > /dev/null
 
 rv=$?
 if [ $rv != 0 ] ; then
